@@ -1,7 +1,13 @@
 *************************************************************************
 Benchmarks for RISCV Processor
 -------------------------------------------------------------------------
+*************************************************************************
+Benchmarks for RISCV Processor 
+and embench for RISCV Processor
 
+Adapt embench to riscv-tests, conforming to riscv-tests' compilation rules, and capable of running on bare metal.
+
+-------------------------------------------------------------------------
 The benchmarks make use of the RISCV C compiler toolchain. You will need
 to list each benchmark in bmarks variable of Makefile. There are a couple
 important points to make about the toolchain.
